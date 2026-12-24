@@ -81,7 +81,7 @@ MO,2021,all,all,deaths,60,deaths,no,ucanews_2024,,
 MO,2022,all,all,deaths,80,deaths,no,mdt_2023,,
 MO,2023,all,all,deaths,88,deaths,no,mdt_2023,Sum of the four Health Bureau quarterly releases,衛生局四季公布數字之和
 MO,2024,all,all,deaths,90,deaths,no,mdt_2024,Sum of the four Health Bureau quarterly releases (22+22+21+25). A May 2025 Legislative Assembly inquiry gives 91,衛生局四季公布數字之和（22+22+21+25）。2025 年 5 月立法會質詢稱為 91 宗
-MO,2025,all,all,deaths,91,deaths,no,mb_2025,"Same article implies 86 for 2024, which does not match the quarterly releases",同一報道推算 2024 年為 86 宗，與季度公布數字不符
+MO,2025,all,all,deaths,91,deaths,no,dsec_demog_2025,Death certificates only; excludes cases later ruled suicide by forensic and police inquiry,只計死亡醫學證明書；未包括經法醫及司警綜合判定的個案
 MO,2022,all,all,crude_rate,11.9,per 100000,yes,mdt_2023,"Deaths / population of about 672,000","死亡人數 ÷ 人口約 672,000"
 MO,2023,all,all,crude_rate,12.9,per 100000,yes,mdt_2023,"Deaths / population of about 684,000","死亡人數 ÷ 人口約 684,000"
 MO,2024,all,all,crude_rate,13.1,per 100000,yes,mdt_2024,"Deaths / population of about 688,000","死亡人數 ÷ 人口約 688,000"
@@ -266,3 +266,11 @@ TW,2024,male,all,deaths,2567,deaths,no,mohw_cod_113,,
 TW,2024,female,all,deaths,1495,deaths,no,mohw_cod_113,,
 TW,2024,male,all,crude_rate,22.2,per 100000,no,mohw_cod_113,,
 TW,2024,female,all,crude_rate,12.6,per 100000,no,mohw_cod_113,,
+MO,2025,male,all,deaths,54,deaths,no,dsec_demog_2025,Death certificates only; excludes cases later ruled suicide by forensic and police inquiry,只計死亡醫學證明書；未包括經法醫及司警綜合判定的個案
+MO,2025,female,all,deaths,37,deaths,no,dsec_demog_2025,Death certificates only; excludes cases later ruled suicide by forensic and police inquiry,只計死亡醫學證明書；未包括經法醫及司警綜合判定的個案
+MO,2025,all,1-14,deaths,1,deaths,no,dsec_demog_2025,Death certificates only; excludes cases later ruled suicide by forensic and police inquiry,只計死亡醫學證明書；未包括經法醫及司警綜合判定的個案
+MO,2025,all,15-39,deaths,40,deaths,no,dsec_demog_2025,Death certificates only; excludes cases later ruled suicide by forensic and police inquiry,只計死亡醫學證明書；未包括經法醫及司警綜合判定的個案
+MO,2025,all,40-64,deaths,33,deaths,no,dsec_demog_2025,Death certificates only; excludes cases later ruled suicide by forensic and police inquiry,只計死亡醫學證明書；未包括經法醫及司警綜合判定的個案
+MO,2025,all,65-79,deaths,13,deaths,no,dsec_demog_2025,Death certificates only; excludes cases later ruled suicide by forensic and police inquiry,只計死亡醫學證明書；未包括經法醫及司警綜合判定的個案
+MO,2025,all,80-84,deaths,2,deaths,no,dsec_demog_2025,Death certificates only; excludes cases later ruled suicide by forensic and police inquiry,只計死亡醫學證明書；未包括經法醫及司警綜合判定的個案
+MO,2025,all,85+,deaths,2,deaths,no,dsec_demog_2025,Death certificates only; excludes cases later ruled suicide by forensic and police inquiry,只計死亡醫學證明書；未包括經法醫及司警綜合判定的個案

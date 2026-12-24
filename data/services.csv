@@ -1,7 +1,7 @@
 region,period,indicator,group,value,unit,source_id,note,note_zh,highlight
-HK,2022/23,psychiatric_new_cases,age 0-29,15492,cases,legco_2025_10,35% of all new psychiatric outpatient cases,佔精神科專科門診新症 35%,no
-HK,2023/24,psychiatric_new_cases,age 0-29,17260,cases,legco_2025_10,39% of all new cases,佔所有新症 39%,no
-HK,2024/25,psychiatric_new_cases,age 0-29,18143,cases,legco_2025_10,39% of all new cases,佔所有新症 39%,yes
+HK,2022/23,psychiatric_new_cases,age 0-29,15492,cases,legco_2025_10,Sum of five published age groups; 37% of all first attendances,五個年齡組相加；佔精神科專科門診首次就診 37%,no
+HK,2023/24,psychiatric_new_cases,age 0-29,16660,cases,legco_2025_10,Sum of five published age groups; 37% of all first attendances,五個年齡組相加；佔首次就診 37%,no
+HK,2024/25,psychiatric_new_cases,age 0-29,18143,cases,legco_2025_10,Sum of five published age groups; 39% of all first attendances,五個年齡組相加；佔首次就診 39%,yes
 HK,2024/25,routine_wait_weeks,children and adolescents,77,weeks,legco_2025_10,Wait for routine (stable) new cases,穩定新症的輪候時間,yes
 HK,2024/25,routine_wait_weeks,adults,21,weeks,legco_2025_10,Wait for routine (stable) new cases,穩定新症的輪候時間,yes
 HK,2023-12 to 2025-09,hotline_calls,18111 Mental Health Support Hotline,208000,calls,legco_2025_10,About 330 calls a day,每日約 330 個來電,no
@@ -9,7 +9,7 @@ TW,2025,people_treated,mental illness (all),1702000,people,udn_mohw_2026,,,yes
 TW,2026-05,psychiatric_beds,acute,7248,beds,udn_mohw_2026,,,no
 TW,2026-05,psychiatric_beds,chronic,12701,beds,udn_mohw_2026,,,no
 TW,2026-05,rehab_places,community psychiatric rehabilitation,13114,places,udn_mohw_2026,301 facilities,共 301 間機構,yes
-MO,2024,hotline_calls,Social Welfare Bureau 24-hour counselling hotline,1475,calls,mo_yearbook_2024,Year not confirmed: yearbook published 2024 may not match the statistical year,年份待核實：年鑑 2024 出版，不一定是統計年,yes
+MO,2023,hotline_calls,Social Welfare Bureau 24-hour counselling hotline,1475,calls,mo_yearbook_2024,Calls received in 2023; published in the 2024 yearbook,2023 年接獲的來電；載於 2024 年年鑑,yes
 HK,2022/23,psychiatric_attendances,all ages,967199,attendances,legco_2025_10,"Hospital Authority specialist outpatient attendances (visits, not patients)",醫院管理局精神科專科門診求診人次（非人數）,no
 HK,2023/24,psychiatric_attendances,all ages,978959,attendances,legco_2025_10,"Hospital Authority specialist outpatient attendances (visits, not patients)",醫院管理局精神科專科門診求診人次（非人數）,no
 HK,2024/25,psychiatric_attendances,all ages,1024287,attendances,legco_2025_10,"Hospital Authority specialist outpatient attendances (visits, not patients)",醫院管理局精神科專科門診求診人次（非人數）,no
@@ -23,8 +23,8 @@ HK,2022/23,first_attendances,all,41887,attendances,lcq12_20251022,,首次求診�
 HK,2023/24,first_attendances,all,44692,attendances,lcq12_20251022,,,no
 HK,2024/25,first_attendances,all,46814,attendances,lcq12_20251022,,,no
 HK,2022/23,first_attendances,age 0-18,12165,attendances,lcq12_20251022,,0-5、6-11、12-18 歲合計,no
-HK,2023/24,first_attendances,age 0-18,13047,attendances,lcq12_20251022,,,no
-HK,2024/25,first_attendances,age 0-18,14342,attendances,lcq12_20251022,,,no
+HK,2023/24,first_attendances,age 0-18,13047,attendances,lcq12_20251022,Sum of ages 0-5; 6-11 and 12-18,0-5、6-11、12-18 歲合計,no
+HK,2024/25,first_attendances,age 0-18,14342,attendances,lcq12_20251022,Sum of ages 0-5; 6-11 and 12-18,0-5、6-11、12-18 歲合計,no
 HK,2022/23,first_attendances,age 12-18,3814,attendances,lcq12_20251022,,,no
 HK,2023/24,first_attendances,age 12-18,4136,attendances,lcq12_20251022,,,no
 HK,2024/25,first_attendances,age 12-18,5215,attendances,lcq12_20251022,,,no
@@ -72,9 +72,9 @@ HK,2020-21,easy_attendances,all,46800,attendances,lcq20_20240522,,,no
 HK,2021-22,easy_attendances,all,43600,attendances,lcq20_20240522,,,no
 HK,2022-23,easy_attendances,all,38800,attendances,lcq20_20240522,,受疫情影響,no
 HK,2019-20,lai_antipsychotic_patients,all,13600,patients,lcq20_20240522,,長效針劑（傳統 9900 + 新一代 3700）；兩類可能重疊,no
-HK,2020-21,lai_antipsychotic_patients,all,13500,patients,lcq20_20240522,,,no
-HK,2021-22,lai_antipsychotic_patients,all,13400,patients,lcq20_20240522,,,no
-HK,2022-23,lai_antipsychotic_patients,all,13100,patients,lcq20_20240522,,,no
+HK,2020-21,lai_antipsychotic_patients,all,13500,patients,lcq20_20240522,Conventional + new generation; the two groups may overlap,傳統加新一代合計；兩類可能重疊,no
+HK,2021-22,lai_antipsychotic_patients,all,13400,patients,lcq20_20240522,Conventional + new generation; the two groups may overlap,傳統加新一代合計；兩類可能重疊,no
+HK,2022-23,lai_antipsychotic_patients,all,13100,patients,lcq20_20240522,Conventional + new generation; the two groups may overlap,傳統加新一代合計；兩類可能重疊,no
 HK,2023-24,lai_antipsychotic_patients,all,13300,patients,lcq20_20240522,,推算,no
 HK,2024-06-07,hotline_18111_cumulative,all,57000,calls,legco_hswsed_20240716,,2023年12月27日啟用起累計,no
 HK,2025-09-30,hotline_18111_cumulative,all,208000,calls,lcq12_20251022,,2023年12月27日啟用起累計,no
@@ -114,3 +114,7 @@ MO,2024,psychiatrist_public,all,16,headcount,mo_al_reply_lo_2024,,衛生局精�
 MO,2024,psychiatric_nurse_public,all,54,headcount,mo_al_reply_lo_2024,,,no
 MO,2024,psychotherapist_public,all,25,headcount,mo_al_reply_lo_2024,,,no
 MO,2024,psychiatric_beds,all,93,beds,mo_al_reply_wong_2025,,仁伯爵綜合醫院；使用率八成以下,no
+HK,2026-09,hotline_18111_cumulative,all,350000,calls,lcq10_20261104,"Over 350,000 answered since December 2023 (lower bound)",2023 年 12 月啟用至 2026 年 9 月，接聽超過 35 萬個來電（下限）,no
+HK,2023/24,student_suicide_deaths_suspected,all,30,cases,lcq10_20261007,Suspected cases reported by schools to the Education Bureau; 60% aged 15 or below. Not coroner statistics,學校向教育局呈報的懷疑個案；60% 為 15 歲或以下；不是死因裁判法庭統計,no
+HK,2024/25,student_suicide_deaths_suspected,all,33,cases,lcq10_20261007,67% aged 15 or below,67% 為 15 歲或以下,no
+HK,2025/26,student_suicide_deaths_suspected,all,23,cases,lcq10_20261007,65% aged 15 or below,65% 為 15 歲或以下,no
