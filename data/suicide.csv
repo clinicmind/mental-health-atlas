@@ -97,6 +97,8 @@ HK,2022,all,15-24,crude_rate,12.2,per 100000,no,csrp_2023,Highest in the CSRP yo
 HK,2024,all,15-24,crude_rate,11.7,per 100000,no,koreatimes_2026,Reported from HKU centre data,報道引用港大中心數據
 TW,2025,all,all,deaths,3951,deaths,no,mohw_cod_2025,111 fewer than 2024,較 2024 年減少 111 人
 TW,2025,all,all,crude_rate,16.9,per 100000,no,mohw_cod_2025,,
+TW,2025,all,all,age_std_rate,12.9,per 100000,no,mohw_suicide_114,,
+TW,2025,all,all,attempt_notifications,50153,reports,no,mohw_suicide_114,"Notifications are counted by report, so one person can be counted more than once",以通報人次計算，同一人可能多於一次
 MO,2015,all,all,deaths,62,deaths,no,gcs_2016,53 were Macau residents,其中 53 人為澳門居民
 MO,2015,all,all,crude_rate,9.6,per 100000,no,gcs_2016,,
 MO,2016,all,all,deaths,63,deaths,no,bastille_2017,52 were Macau residents,其中 52 人為澳門居民
