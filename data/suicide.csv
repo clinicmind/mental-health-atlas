@@ -80,7 +80,7 @@ MO,2019,all,all,deaths,66,deaths,no,ucanews_2024,,
 MO,2021,all,all,deaths,60,deaths,no,ucanews_2024,,
 MO,2022,all,all,deaths,80,deaths,no,mdt_2023,,
 MO,2023,all,all,deaths,88,deaths,no,mdt_2023,Sum of the four Health Bureau quarterly releases,衛生局四季公布數字之和
-MO,2024,all,all,deaths,90,deaths,no,mdt_2024,Sum of the four Health Bureau quarterly releases (22+22+21+25). A May 2025 Legislative Assembly inquiry and AAMacau report 91,衛生局四季公布數字之和（22+22+21+25）。2025 年 5 月立法會質詢及論盡媒體報道為 91 宗
+MO,2024,all,all,deaths,90,deaths,no,mdt_2024,Sum of the four Health Bureau quarterly releases (22+22+21+25). A May 2025 Legislative Assembly inquiry gives 91,衛生局四季公布數字之和（22+22+21+25）。2025 年 5 月立法會質詢稱為 91 宗
 MO,2025,all,all,deaths,91,deaths,no,mb_2025,"Same article implies 86 for 2024, which does not match the quarterly releases",同一報道推算 2024 年為 86 宗，與季度公布數字不符
 MO,2022,all,all,crude_rate,11.9,per 100000,yes,mdt_2023,"Deaths / population of about 672,000","死亡人數 ÷ 人口約 672,000"
 MO,2023,all,all,crude_rate,12.9,per 100000,yes,mdt_2023,"Deaths / population of about 684,000","死亡人數 ÷ 人口約 684,000"
